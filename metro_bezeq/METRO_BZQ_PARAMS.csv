@@ -1,0 +1,9 @@
+_start meta data
+ParamName,Value,Description
+String,String,String
+,,
+_end meta data
+INFRA_CODE,4,קוד תשתית בזק ב-BBLMetroSpeed
+DEFAULT_TERM,36,תקופת ברירת מחדל
+DEFAULT_LINE_TYPE,N,IsManbas ברירת מחדל
+ACTIVE_PROMO,EOY2026,קוד המבצע הפעיל

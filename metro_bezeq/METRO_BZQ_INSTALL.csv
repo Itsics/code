@@ -1,0 +1,7 @@
+_start meta data
+InstallType,Description,Nrc,SortOrder
+String,String,Float,Integer
+,,,
+_end meta data
+STANDARD,התקנה רגילה,,1
+EXPRESS,התקנה מהירה [לאמת],,2

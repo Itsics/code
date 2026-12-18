@@ -1,0 +1,7 @@
+_start meta data
+CpeCode,Description,MinValue,MaxValue,ChargeType,Mrc,Nrc
+String,String,Integer,Integer,String,Float,Float
+,,,,,,
+_end meta data
+CPE-1G,נתב/ממיר עד 1G [לאמת דגם],0,1000,Monthly,,
+CPE-10G,נתב/ממיר 2G-10G [לאמת דגם],1001,10000,Monthly,,
